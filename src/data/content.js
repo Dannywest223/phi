@@ -265,3 +265,98 @@ export const pageHeroes = {
       "Become a member of PHI-MCSL and access cooperative savings, credit, housing, investment and welfare opportunities.",
   },
 };
+
+
+// ============ OUR SCHEMES ============
+export const schemes = [
+    {
+      id: "01",
+      title: "Daily Savings",
+      description:
+        "A flexible daily thrift scheme for members who earn daily income — save small, consistent amounts and build steady financial standing.",
+      icon: "CalendarDays",
+    },
+    {
+      id: "02",
+      title: "Weekly Savings",
+      description:
+        "Weekly contribution plan designed for traders, artisans and salary earners — disciplined savings with clear records.",
+      icon: "CalendarRange",
+    },
+    {
+      id: "03",
+      title: "Monthly Savings",
+      description:
+        "The core cooperative savings scheme — regular monthly contributions that build your capital and qualify you for credit facilities.",
+      icon: "CalendarCheck",
+    },
+    {
+      id: "04",
+      title: "End-of-Year Food Packages",
+      description:
+        "Cooperative bulk purchase of essential food items, distributed to members at festive periods at fair, cooperative prices.",
+      icon: "Package",
+    },
+    {
+      id: "05",
+      title: "Weekly Rotational Contributions",
+      description:
+        "A rotating thrift scheme where members contribute weekly and take turns receiving the pooled sum — a powerful community savings tool.",
+      icon: "Repeat",
+    },
+    {
+      id: "06",
+      title: "Other Approved Schemes",
+      description:
+        "Additional cooperative schemes approved by the general assembly from time to time to meet member needs.",
+      icon: "Layers",
+    },
+  ];
+  
+  // ============ RESOURCES & NEWS ============
+  export const newsItems = [
+    {
+      date: "Coming Soon",
+      category: "Announcement",
+      title: "PHI-MCSL Digital Platform Rollout",
+      excerpt:
+        "The cooperative is preparing to launch its digital membership platform for savings, contributions and scheme tracking.",
+    },
+    {
+      date: "Coming Soon",
+      category: "Notice",
+      title: "Annual General Meeting",
+      excerpt:
+        "Notice of the upcoming Annual General Meeting — date, venue and agenda will be communicated to all members.",
+    },
+    {
+      date: "Coming Soon",
+      category: "Update",
+      title: "New Housing Scheme Phase",
+      excerpt:
+        "Details of the next housing scheme phase will be announced to eligible members in due course.",
+    },
+  ];
+  
+  export const resourceLinks = [
+    {
+      title: "Member Education",
+      description: "Guides and materials to help members understand cooperative savings, credit and financial discipline.",
+      icon: "GraduationCap",
+    },
+    {
+      title: "Downloads & Forms",
+      description: "Membership forms, loan application forms and other official cooperative documents.",
+      icon: "Download",
+    },
+    {
+      title: "Annual Reports",
+      description: "Transparent yearly reports on the cooperative's financial performance and activities.",
+      icon: "FileText",
+    },
+    {
+      title: "Policies & Disclosures",
+      description: "Cooperative policies, disclosures and governance documents available to all members.",
+      icon: "ShieldCheck",
+    },
+  ];
